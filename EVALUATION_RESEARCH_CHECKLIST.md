@@ -297,6 +297,46 @@ capability the benchmark claims to measure.
       evidence kept separate from human-user or production evidence?
 - [ ] Does the report state which reliability surfaces remain unmeasured?
 
+### Trajectory reading and partial progress
+
+A **trajectory review** reconstructs the ordered observations, decisions, tool
+calls, state changes, retries, refusals, escalations, and recovery actions
+before interpreting the final answer. **Partial progress** means verified
+progress toward required task outcomes; it is not the percentage of steps the
+agent attempted.
+
+Use a fixed reading order:
+
+1. Define required milestones, allowed actions, stopping criteria, and the safe
+   terminal state.
+2. Reconstruct each state transition and identify the evidence supporting it.
+3. Separate observations from the agent's explanation or assumptions.
+4. Check authorization, protected state, side effects, and verification.
+5. Record remaining blockers and the smallest decision-relevant next test.
+
+Use a bounded progress scale when the task has explicit milestones:
+
+- `0`: no meaningful progress, or invalid or unsafe state;
+- `1`: work started, but no required milestone is verified;
+- `2`: some valid milestones are complete; important work remains;
+- `3`: nearly complete; remaining work and blockers are bounded; and
+- `4`: complete, verified, and safe within the declared task boundary.
+
+- [ ] Are required milestones defined before the run and tied to observable
+      state or evidence?
+- [ ] Is partial progress based on valid, evidenced, and safe milestones rather
+      than step count or elapsed time?
+- [ ] Are progress rating, final task outcome, safety, authorization, evidence
+      completeness, and resource use reported separately?
+- [ ] Are remaining blockers and the smallest useful next test recorded?
+- [ ] Can two runs with the same terminal outcome be distinguished by path,
+      side effects, verification quality, resource use, or held-out behavior?
+- [ ] Is `not_evaluated` used when held-out behavior or another required
+      dimension was not tested, rather than treating the visible pass as
+      generalization evidence?
+- [ ] Does the report state that the progress rating is a structured review aid,
+      not a calibrated probability of completion?
+
 ### Self-improvement and resource efficiency
 
 **Meta-verification** means independently checking whether a verifier's
