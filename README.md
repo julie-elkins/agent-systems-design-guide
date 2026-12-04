@@ -46,6 +46,11 @@ For research projects, start with the
 question before the artifact and shows how to connect the question, method,
 contributions, results, and claim boundary.
 
+When a decision depends on finding and checking external information, use
+[AI Evidence Discovery & Validation](AI_EVIDENCE_DISCOVERY_VALIDATION.md).
+It separates discovery, source validation, claim support, uncertainty, and the
+decision to act, search again, defer, or escalate.
+
 ## Handling ambiguity
 
 When requirements or evidence are incomplete, start with the decision the system must
