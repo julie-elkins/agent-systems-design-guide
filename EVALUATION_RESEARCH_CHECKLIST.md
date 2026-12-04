@@ -151,6 +151,16 @@ also present.
 - [ ] If traces are reused for training, fine-tuning, or publication, is that
       reuse separately authorized for privacy, security, rights, provider terms,
       consent, retention, and access?
+- [ ] If the decision depends on external information, are discovery and
+      validation treated as separate steps?
+- [ ] Does each important claim have a source reference, revision or access
+      date, scope, and explicit support status?
+- [ ] Has citation entailment been checked—does the source actually support the
+      claim rather than merely discuss a related topic?
+- [ ] Are direct, alternative, disconfirming, and gap searches recorded when
+      the decision is consequential?
+- [ ] Are stale, conflicting, unavailable, and insufficient sources visible
+      rather than collapsed into a single trust score?
 - [ ] Are protocol reach and substantive domain success reported separately
       when the workflow has a meaningful checkpoint?
 - [ ] Does every result say what evidence it observed and what it did not observe?

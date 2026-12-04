@@ -50,6 +50,26 @@ For example, a study may connect revision-aware evidence to organizational
 reauthorization decisions after system change. The contribution is the tested
 connection, not ownership of every component in it.
 
+### Information discovery and validation
+
+When the research question depends on external information, separate the
+information path from the conclusion. **Discovery** means locating candidate
+sources. **Validation** means checking their scope, currency, authority,
+independence, and support for the claim.
+
+Record:
+
+- the direct, alternative, disconfirming, and gap searches;
+- the source identity, revision or access date, and scope;
+- the claim–evidence relationship, including partial or conflicting support;
+- what was not searched or could not be verified;
+- the stopping rule; and
+- whether the result supports action, further search, deferral, or escalation.
+
+An automatically collected reading list can be useful for discovery without
+being a reviewed bibliography. A citation can be relevant without entailing the
+claim. Keep those boundaries visible in the protocol and the final report.
+
 ## 3. Define the object and the claim
 
 Write the object being studied before choosing a metric:
