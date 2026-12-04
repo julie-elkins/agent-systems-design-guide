@@ -16,6 +16,27 @@ Include a deliberate case that passes the current question set while failing a
 decision-relevant requirement. If the case passes, the audit must block the
 aggregate decision until the criterion is added or explicitly waived.
 
+## Case-specific criterion record
+
+When a broad question hides a decision-relevant boundary, add a case-specific
+criterion record rather than adding weight to the broad question. The record
+must include:
+
+- `criterion_id` and revision;
+- `applies_when`;
+- `pass_when` and `fail_when`;
+- `required_evidence`;
+- one minimal positive example;
+- one realistic near-miss;
+- the criterion result separate from the overall task result; and
+- reviewer disagreement, miss type, and adjudication status.
+
+A near-miss is an almost-correct example that violates the criterion while
+remaining plausible to a broad quality judge. Adjudication is the explicit
+decision about which interpretation becomes the reusable rule. Until that
+decision is made, the criterion should remain `needs_adjudication`, not be
+silently averaged into a final label.
+
 ## Decision
 
 Teach and require a question-level evaluator contract for rubric-based
