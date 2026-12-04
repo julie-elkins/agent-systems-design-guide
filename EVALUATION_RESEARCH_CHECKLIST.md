@@ -250,6 +250,29 @@ does not make the judge valid without calibration.
 - [ ] Is the evaluated model prevented from silently rewriting the rubric or
       question set that judges its output?
 
+### 7.2 Case-specific criteria and disagreement evidence
+
+A **case-specific criterion** is a versioned rule for one task situation, not a
+new aggregate score. It makes the human judgment reusable by naming when the
+criterion applies, what evidence settles it, and what a realistic boundary case
+looks like.
+
+- [ ] Does each decision-relevant criterion state `applies_when`,
+      `pass_when`, `fail_when`, and `required_evidence`?
+- [ ] Does each criterion have a minimal positive example and a near-miss,
+      meaning an almost-correct example that violates the criterion?
+- [ ] Are criterion results retained separately from broad quality, task
+      completion, partial progress, safety, authorization, and evidence
+      completeness?
+- [ ] Are disagreement reason, miss type, evidence reference, reviewer state,
+      and disposition preserved at criterion level?
+- [ ] Is unresolved disagreement represented as `needs_adjudication` rather
+      than hidden in an average or forced label?
+- [ ] Are criterion revisions versioned and rechecked on calibration,
+      regression, and held-out cases?
+- [ ] Has the team checked that case-specific criteria are reusable across a
+      defined case family rather than overfitted to one example?
+
 ## 8. Reliability and variance
 
 **Evaluation reliability** means the result is sufficiently stable under the
