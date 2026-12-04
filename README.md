@@ -51,6 +51,19 @@ When a decision depends on finding and checking external information, use
 It separates discovery, source validation, claim support, uncertainty, and the
 decision to act, search again, defer, or escalate.
 
+### Weekly information source review
+
+The repository includes a scheduled, metadata-only source watch for the public
+[AI and Information Seeking research site](https://bdlund.github.io/ai-information-seeking/).
+The workflow checks the source pages weekly and opens a draft pull request only
+when the observed metadata changes. It records titles, links, hashes, exposed
+update dates, and link counts; it does not copy article text or automatically
+change course, lab, design-guide, or production content.
+
+The draft review is a proposal, not approval. A human reviewer must validate
+scope, freshness, claim support, contradictions, and the smallest useful
+follow-up before another repository is changed.
+
 ## Handling ambiguity
 
 When requirements or evidence are incomplete, start with the decision the system must
