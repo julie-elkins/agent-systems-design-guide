@@ -1,0 +1,53 @@
+name: Weekly information source review
+
+on:
+  schedule:
+    # Monday at 14:00 UTC. The workflow is intentionally review-producing,
+    # not an automatic content or merge workflow.
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Compare public source metadata
+        run: python3 scripts/check_information_sources.py
+
+      - name: Open a draft review PR when sources changed
+        if: ${{ success() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- reports/information-source-snapshot.json reports/information-source-review.md; then
+            echo "No source metadata changes."
+            exit 0
+          fi
+
+          existing_pr="$(gh pr list --state open --json headRefName --jq '.[] | select(.headRefName | startswith("automation/weekly-information-review-")) | .headRefName' | head -n 1)"
+          if [ -n "$existing_pr" ]; then
+            echo "An information review PR is already open: $existing_pr"
+            exit 0
+          fi
+
+          branch="automation/weekly-information-review-${GITHUB_RUN_ID}"
+          git switch -c "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/information-source-snapshot.json
+          git add reports/information-source-review.md
+          git commit -m "chore: update weekly information source review"
+          git push --set-upstream origin "$branch"
+          gh pr create \
+            --draft \
+            --base main \
+            --head "$branch" \
+            --title "Weekly information source review" \
+            --body-file reports/information-source-review.md
