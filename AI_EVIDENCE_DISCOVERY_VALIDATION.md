@@ -42,6 +42,28 @@ Use more than one search path when the decision is consequential:
 Record the query, source class, date, and reason each path was used. Search
 ranking or popularity is a discovery signal, not evidence of correctness.
 
+## 2.1 Use ecosystem catalogs as discovery inputs
+
+Community catalogs and example repositories can help identify patterns,
+providers, tools, and teaching examples. Treat them as discovery inputs, not
+evidence that an application is reliable, safe, production-ready, or
+appropriate for a course.
+
+For each example selected from a catalog, record:
+
+- the task or decision it supports;
+- provider, framework, tools, data, memory, and permissions;
+- how success is defined;
+- what trace or evidence is available;
+- the failure and recovery path; and
+- what the example does not establish.
+
+Popularity, stars, breadth, or a polished demo may justify inspection. They do
+not replace controlled evaluation, source validation, or evidence matched to
+the decision. The smallest useful follow-up is often to run one example under
+a fixed task and rubric, then compare its observed evidence with the claim
+being made.
+
 ## 3. Validate the source before using it
 
 For every candidate source, record:
