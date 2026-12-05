@@ -1,14 +1,13 @@
 # Weekly information source review
 
-- Observed: `2026-12-04T22:25:55+00:00`
-- Status: `baseline_created`
+- Observed: `2026-12-05T11:16:23+00:00`
+- Status: `changed`
 - Scope: metadata only; page text and article content are not copied.
+- Comparison: content hashes are used for the stable research pages; the dynamic changelog is compared by title, update date, and tracked links.
 
 ## Observed changes
 
-- New source page observed: https://bdlund.github.io/ai-information-seeking/
-- New source page observed: https://bdlund.github.io/ai-information-seeking/reading-list.html
-- New source page observed: https://bdlund.github.io/ai-information-seeking/research.html
+- New source page observed: https://claude.com/changelog
 
 ## Source metadata
 
@@ -17,6 +16,7 @@
 | https://bdlund.github.io/ai-information-seeking/ | AI and Information Seeking: research and reading list | 2026-11-30 | 19 |
 | https://bdlund.github.io/ai-information-seeking/reading-list.html | Reading list: AI and information seeking | 2026-11-30 | 184 |
 | https://bdlund.github.io/ai-information-seeking/research.html | Research on AI and information seeking | 2026-11-30 | 71 |
+| https://claude.com/changelog | Changelog | Claude by Anthropic | not exposed | 104 |
 
 ## Human review checklist
 

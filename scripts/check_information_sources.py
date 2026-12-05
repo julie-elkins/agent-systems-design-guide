@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare metadata from the public AI information-seeking research site."""
+"""Compare metadata from public research and product-change sources."""
 
 from __future__ import annotations
 
@@ -16,18 +16,26 @@ from urllib.request import Request, urlopen
 
 
 SCHEMA_VERSION = 1
-USER_AGENT = "julie-elkins-research-review/1.0"
+USER_AGENT = "julie-elkins-research-review/1.1"
 SOURCE_URLS = (
     "https://bdlund.github.io/ai-information-seeking/",
     "https://bdlund.github.io/ai-information-seeking/reading-list.html",
     "https://bdlund.github.io/ai-information-seeking/research.html",
+    "https://claude.com/changelog",
 )
 TRACKED_HOSTS = {
     "bdlund.github.io",
+    "anthropic.com",
+    "claude.com",
+    "docs.anthropic.com",
     "doi.org",
     "arxiv.org",
     "openalex.org",
 }
+# The changelog is rendered dynamically, so its page hash can change without
+# a meaningful source update. Use stable metadata for that source; retain
+# content-hash comparison for the research site.
+CONTENT_HASHED_HOSTS = {"bdlund.github.io"}
 LAST_UPDATED_PATTERN = re.compile(
     r"last updated\s+([0-9]{4}-[0-9]{2}-[0-9]{2})",
     re.IGNORECASE,
@@ -147,10 +155,11 @@ def _changes(
         if old is None:
             changes.append(f"New source page observed: {url}")
             continue
+        fields = ["title", "last_updated", "tracked_links"]
+        if urlparse(url).hostname in CONTENT_HASHED_HOSTS:
+            fields.insert(1, "content_sha256")
         changed_fields = [
-            field
-            for field in ("title", "content_sha256", "last_updated", "tracked_links")
-            if old.get(field) != source.get(field)
+            field for field in fields if old.get(field) != source.get(field)
         ]
         if changed_fields:
             changes.append(
@@ -184,6 +193,8 @@ def _write_outputs(
         f"- Observed: `{observed_at}`",
         f"- Status: `{status}`",
         "- Scope: metadata only; page text and article content are not copied.",
+        "- Comparison: content hashes are used for the stable research pages; "
+        "the dynamic changelog is compared by title, update date, and tracked links.",
         "",
         "## Observed changes",
         "",
