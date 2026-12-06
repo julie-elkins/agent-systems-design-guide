@@ -54,8 +54,11 @@ decision to act, search again, defer, or escalate.
 ### Weekly information source review
 
 The repository includes a scheduled, metadata-only source watch for the public
-[AI and Information Seeking research site](https://bdlund.github.io/ai-information-seeking/)
-and the [Claude changelog](https://claude.com/changelog). The workflow checks
+[AI and Information Seeking research site](https://bdlund.github.io/ai-information-seeking/),
+the [Claude changelog](https://claude.com/changelog), the
+[Intelligence as a Resource repository](https://github.com/sebkrier/intelligence-as-a-resource),
+[Freehand](https://arxiv.org/abs/2612.02442), and
+[Stanford CS 329Z](https://cs329z.stanford.edu/index.html). The workflow checks
 these source pages weekly and opens a draft pull request only when the observed
 metadata changes. It records titles, links, hashes, exposed update dates, and
 link counts; it does not copy article text or automatically change course, lab,
@@ -64,6 +67,25 @@ design-guide, or production content.
 The draft review is a proposal, not approval. A human reviewer must validate
 scope, freshness, claim support, contradictions, and the smallest useful
 follow-up before another repository is changed.
+
+### Harness control versus decision validity
+
+A **harness** is the surrounding workflow that gives an agent tools, prompts,
+permissions, limits, state, and evidence capture. A harness controls what the
+agent can do and what the run can record. It does not establish whether the
+result is valid for the decision.
+
+Keep execution control and decision validity as separate checks:
+
+- execution control asks whether the run stayed within its tools, permissions,
+  budget, stopping rule, recovery path, and evidence contract;
+- decision validity asks whether the task, evaluator, evidence, and claim
+  support the decision being made.
+
+A feature-rich harness can improve observability or recovery while still
+producing weak decision evidence. A minimal harness can expose a valid
+comparison while still being unsafe for an external action. Compare the
+controls and the decision evidence separately.
 
 ## Handling ambiguity
 
