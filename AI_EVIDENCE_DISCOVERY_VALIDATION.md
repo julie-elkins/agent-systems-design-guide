@@ -133,6 +133,27 @@ Keep these dimensions separate:
 Retrieval success is not answer correctness. A system can retrieve a relevant
 source and still misread it, overstate it, or apply it outside its scope.
 
+## Source-to-lesson transformation
+
+When the evidence will become teaching material, add one more boundary between
+source validation and delivery. A source can be authoritative and still be
+wrong for the learner's role, level, objective, or decision.
+
+Record:
+
+- the learner decision and measurable objective;
+- current knowledge and the specific gap;
+- the source scope, revision, owner, and permitted use;
+- the prerequisite fundamentals required to understand it;
+- the role- or domain-specific adaptation made by the trainer;
+- the accessibility checks and equivalent participation path; and
+- what remains unverified after the adaptation.
+
+Do not copy source documentation into a lesson and call the gap closed.
+Adaptation is an instructional interpretation that needs its own review. The
+source facts, the trainer's explanation, and the learner's demonstrated
+performance are different evidence types.
+
 ## 7. Teaching and lab pattern
 
 An effective teaching activity uses a small synthetic source set containing:

@@ -22,6 +22,9 @@ SOURCE_URLS = (
     "https://bdlund.github.io/ai-information-seeking/reading-list.html",
     "https://bdlund.github.io/ai-information-seeking/research.html",
     "https://claude.com/changelog",
+    "https://github.com/sebkrier/intelligence-as-a-resource",
+    "https://arxiv.org/abs/2612.02442",
+    "https://cs329z.stanford.edu/index.html",
 )
 TRACKED_HOSTS = {
     "bdlund.github.io",
@@ -31,6 +34,8 @@ TRACKED_HOSTS = {
     "doi.org",
     "arxiv.org",
     "openalex.org",
+    "github.com",
+    "stanford.edu",
 }
 # The changelog is rendered dynamically, so its page hash can change without
 # a meaningful source update. Use stable metadata for that source; retain
