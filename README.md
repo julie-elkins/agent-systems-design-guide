@@ -480,6 +480,29 @@ boundary visible for one declared workflow. It does not prove that memory
 improves every task or that a provider-specific memory implementation transfers
 to production.
 
+### 22. Three evaluation claims before one score
+
+Keep **artifact quality**, **evidence completeness**, and **evaluator
+validity** separate:
+
+- artifact quality asks whether the output meets the declared rubric;
+- evidence completeness asks whether the required checks actually ran and
+  produced sufficient evidence; and
+- evaluator validity asks whether the scorer catches seeded false passes and
+  agrees with calibrated human judgments.
+
+Also keep the roles distinct: a generator proposes an artifact, a harness runs
+the cases and records observable evidence, an evaluator judges against criteria,
+and a benchmark compares systems over a declared case set.
+
+Why: a polished output can hide missing evidence, and a passing score can hide
+an invalid evaluator. `not_evaluated` is the correct result when required
+evidence is missing or invalid; evidence completeness and evaluator validity
+are preconditions for trusting an aggregate summary.
+
+See the [separate evaluation claims decision](decisions/separate-evaluation-claims.md)
+and the [three evaluation claims teaching strategy](https://github.com/julie-elkins/ai-teaching-strategies/blob/main/strategies/three-evaluation-claims.md).
+
 ## How to use this guide
 
 For a new build:
