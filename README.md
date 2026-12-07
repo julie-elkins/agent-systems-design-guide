@@ -283,6 +283,18 @@ Why: an evaluator that shares the builder's assumptions can approve the same fai
 the builder introduced. A second pass is not independent merely because it runs in a
 different function.
 
+### 16. Customer-proxy build and defense
+
+Use one fictional stakeholder brief to connect a learner's build, evaluation
+evidence, revision, and final defense. The
+[customer-proxy build and defense decision](decisions/customer-proxy-build-and-defense.md)
+defines the public-safe boundary, the coach/evaluator/reviewer separation, and
+the evidence needed before making a bounded recommendation.
+
+Why: a realistic decision and change request can teach judgment without
+pretending that a short course provides live customer access or production
+readiness.
+
 What this proves: the known degraded case was caught by the independent evaluation
 path. It does not prove that the breaker will find every future failure.
 
