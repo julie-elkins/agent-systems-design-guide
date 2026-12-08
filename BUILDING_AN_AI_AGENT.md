@@ -269,6 +269,28 @@ For a learner-facing agent, expose:
 - the cost and privacy boundary; and
 - what the learner should do when the coach refuses.
 
+### Curriculum maintenance is a separate decision
+
+When a technical product changes, do not let a source update silently become a
+published lesson update. Record the previous and current source revisions,
+identify the affected concepts, workshops, labs, and assessments, rerun the
+relevant evaluation cases, and create a human-review packet.
+
+The update packet should distinguish:
+
+- `needs_review`: the source is approved and affected learning material is
+  identifiable;
+- `not_evaluated`: the source is stale, conflicting, or missing evidence; and
+- `refused`: the source is outside the approved boundary.
+
+The packet may recommend what to inspect next, but it must not authorize
+publication. Identifying a likely change is evidence for review, not the
+decision to release it.
+
+The public [AI Training Coach curriculum-update workflow](https://github.com/julie-elkins/ai-training-coach/blob/main/curriculum-update.html)
+demonstrates this with synthetic autonomy-platform material. It does not fetch
+live documentation or use proprietary product content.
+
 ## 11. State the claim boundary
 
 Every release note, portfolio page, and evaluation report should say what the
@@ -297,6 +319,11 @@ shows the offline cases, while the
 [lessons-learned report](https://julie-elkins.github.io/agent/training-coach-trial.html)
 records what changed after live testing. These pages intentionally do not claim
 that a passing case establishes universal model correctness.
+
+The standalone [C++ debugging lab](https://github.com/julie-elkins/ai-training-coach/tree/main/labs/cpp-debugging)
+adds a small executable learning artifact: a deliberate bug, a corrected
+implementation, and representative tests. It demonstrates a reviewable
+example, not production autonomy engineering readiness.
 
 ### Remember
 
