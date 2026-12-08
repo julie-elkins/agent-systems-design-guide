@@ -295,6 +295,17 @@ Why: a realistic decision and change request can teach judgment without
 pretending that a short course provides live customer access or production
 readiness.
 
+### 17. Curriculum maintenance packets
+
+When a technical source changes, map the revision to affected concepts,
+workshops, labs, and assessments before anyone publishes an update. The
+[AI Training Coach curriculum-update workflow](https://github.com/julie-elkins/ai-training-coach/blob/main/curriculum-update.html)
+demonstrates the pattern with synthetic autonomy-platform material and keeps
+publication unauthorized until human review.
+
+Why: current technical learning is part of the product, but source discovery,
+claim support, content revision, and publication are different decisions.
+
 What this proves: the known degraded case was caught by the independent evaluation
 path. It does not prove that the breaker will find every future failure.
 
