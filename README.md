@@ -46,6 +46,11 @@ For research projects, start with the
 question before the artifact and shows how to connect the question, method,
 contributions, results, and claim boundary.
 
+For a compact experiment or evidence record, use the
+[Research Note Template](docs/templates/research-note-template.md). It covers
+the question, hypothesis, baseline, method, controls, result, failure cases,
+claim boundary, and next experiment.
+
 When a decision depends on finding and checking external information, use
 [AI Evidence Discovery & Validation](AI_EVIDENCE_DISCOVERY_VALIDATION.md).
 It separates discovery, source validation, claim support, uncertainty, and the
