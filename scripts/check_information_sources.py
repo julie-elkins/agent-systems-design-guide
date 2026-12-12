@@ -25,6 +25,7 @@ SOURCE_URLS = (
     "https://github.com/sebkrier/intelligence-as-a-resource",
     "https://arxiv.org/abs/2612.02442",
     "https://cs329z.stanford.edu/index.html",
+    "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
 )
 TRACKED_HOSTS = {
     "bdlund.github.io",
@@ -36,11 +37,12 @@ TRACKED_HOSTS = {
     "openalex.org",
     "github.com",
     "stanford.edu",
+    "ericmjl.github.io",
 }
 # The changelog is rendered dynamically, so its page hash can change without
 # a meaningful source update. Use stable metadata for that source; retain
 # content-hash comparison for the research site.
-CONTENT_HASHED_HOSTS = {"bdlund.github.io"}
+CONTENT_HASHED_HOSTS = {"bdlund.github.io", "ericmjl.github.io"}
 LAST_UPDATED_PATTERN = re.compile(
     r"last updated\s+([0-9]{4}-[0-9]{2}-[0-9]{2})",
     re.IGNORECASE,
