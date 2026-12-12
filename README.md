@@ -63,11 +63,12 @@ The repository includes a scheduled, metadata-only source watch for the public
 the [Claude changelog](https://claude.com/changelog), the
 [Intelligence as a Resource repository](https://github.com/sebkrier/intelligence-as-a-resource),
 [Freehand](https://arxiv.org/abs/2612.02442), and
-[Stanford CS 329Z](https://cs329z.stanford.edu/index.html). The workflow checks
-these source pages weekly and opens a draft pull request only when the observed
-metadata changes. It records titles, links, hashes, exposed update dates, and
-link counts; it does not copy article text or automatically change course, lab,
-design-guide, or production content.
+[Stanford CS 329Z](https://cs329z.stanford.edu/index.html), plus the public
+[paper-to-notebook learning article](https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/).
+The workflow checks these source pages weekly and opens a draft pull request
+only when the observed metadata changes. It records titles, links, hashes,
+exposed update dates, and link counts; it does not copy article text or
+automatically change course, lab, design-guide, or production content.
 
 The draft review is a proposal, not approval. A human reviewer must validate
 scope, freshness, claim support, contradictions, and the smallest useful
@@ -254,7 +255,18 @@ Why: a fallback model, fluent handoff, or local completion flag can hide an
 unresolved external action. The workflow must show whether the action was
 authorized, what state actually exists, and whether continuation is safe.
 
-### 13. Instructor calibration
+### 13. Agent identity and control effectiveness
+
+The [agent identity and control effectiveness decision](decisions/agent-identity-and-control-effectiveness.md)
+keeps acting identity, authorization, evidence custody, cross-organization
+boundaries, repeated runs, negative controls, and pass-rate denominators
+separate. A gateway or policy can constrain execution; it does not by itself
+prove that the result is valid for the decision.
+
+Why: a declared control can be misbound, mutable, or evaluated by the same
+component that benefits from reporting success.
+
+### 14. Instructor calibration
 
 Use a fixed observer rubric to evaluate technical accuracy, hands-on execution,
 live debugging, audience adaptation, and safety behavior. Record stable signals,
