@@ -122,6 +122,12 @@ ontology](decisions/semantic-context-vs-ontology.md) explains why a useful
 metadata-backed context layer is not automatically a formal ontology or proof that
 an answer is correct.
 
+For the transition from a promising demo to a workflow a team can operate and
+defend, use [From demo to durable agent delivery](decisions/demo-to-durable-agent-delivery.md).
+It connects decision ownership, system boundaries, harness changes, operational
+acceptance, provenance, and reusable learning without turning vendor examples
+into universal benchmarks.
+
 ## Pattern catalog
 
 ### 1. Evidence contract

@@ -107,6 +107,35 @@ Do not copy private prompts, raw traces, credentials, or protected content into 
 public test set. Use identifiers, bounded metadata, synthetic fixtures, or local-only
 artifacts behind an explicit boundary.
 
+### Simplify a harness only after measuring the control path
+
+When a model or tool improves, a team may be able to remove prompt prose,
+delegation steps, or other scaffolding. Treat that as an evaluated candidate
+change rather than as an obvious cleanup.
+
+Before removing a rule:
+
+1. Freeze the task set, evaluator, permissions, budget, and environment.
+2. Keep an unchanged configuration as the control.
+3. Record which rules are duplicated by executable hooks and which rules still
+   influence model behavior before a hook fires.
+4. Compare task outcome, repeated-run reliability, cost, latency, retries,
+   hook rejections, safety findings, and unintended changes.
+5. Rerun negative controls and held-out cases.
+6. Define the revert condition before looking at the result.
+
+An **unchanged control** is the comparison configuration kept stable so that a
+result is not mistakenly attributed to the edited prompt when the model,
+environment, or task set changed. A hook is an executable check that blocks or
+records a violation. A hook firing less often is not automatically better:
+removing prose may cause the agent to make a violation and be rejected later,
+adding retries and cost.
+
+Keep an agent-produced conversation or commit link as supporting provenance,
+not as the authoritative specification. The accepted task contract, decision
+record, or architecture record should state which interpretation won, what was
+discarded, and what must be rechecked after a change.
+
 ### Domain evidence and source trust
 
 A data-backed workflow is not automatically differentiated or trustworthy
