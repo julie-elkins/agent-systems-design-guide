@@ -93,6 +93,10 @@ producing weak decision evidence. A minimal harness can expose a valid
 comparison while still being unsafe for an external action. Compare the
 controls and the decision evidence separately.
 
+The [control boundary versus decision validity decision](decisions/control-boundary-vs-decision-validity.md)
+provides a concrete failure taxonomy and a synthetic comparison for keeping
+control results, task outcomes, evidence status, and final decisions separate.
+
 ## Handling ambiguity
 
 When requirements or evidence are incomplete, start with the decision the system must
