@@ -43,6 +43,31 @@ broader decision than its evidence can carry.
 The design choice to keep the reasoning here and the operational controls in the
 harness is recorded in the [evaluation and release decision record](decisions/agent-evaluation-and-release.md).
 
+## Control boundary and decision validity
+
+A harness controls what an agent can do. It does not establish whether the
+result is valid for the decision.
+
+Keep these questions separate in the evaluation record:
+
+- **Control:** was the action permitted under the declared authority and scope?
+- **Outcome:** did the task reach the required state or milestone?
+- **Evidence:** is the postcondition present, current, and independently
+  verifiable?
+- **Decision:** what action is justified now: approve, hold, or escalate?
+
+An allowed action can produce a wrong tool result. A correctly blocked action
+can leave the task incomplete. A complete-looking path can lack the evidence
+needed to support approval. These are different failure categories and should
+not be collapsed into one control score.
+
+Use the provider-neutral
+[Agent Reliability Field Lab](https://github.com/julie-elkins/claude-evaluation-lab/tree/main/interactive-labs)
+for a short learner-facing demonstration, and the
+[metadata-only harness companion](https://github.com/julie-elkins/agent-assurance-harness/tree/main/examples/agent-reliability-field-lab)
+for a deterministic classification record. Both are synthetic teaching
+artifacts; neither is a production approval.
+
 Before building or expanding a benchmark, use the
 [Evaluation Research Checklist](EVALUATION_RESEARCH_CHECKLIST.md). It is a
 research-informed preflight for task setup, reward or scoring rules, environment
