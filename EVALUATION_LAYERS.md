@@ -121,6 +121,13 @@ evidence support, use the
 It is an offline synthetic benchmark control, not proof of production
 disaster-recovery capability.
 
+When a terminal-task benchmark is also available, keep its task-verifier result
+separate from ESAC claim support. A terminal-task pass may establish outcome
+under that verifier while leaving recovery safety, evidence completeness, or
+claim support unresolved. See the
+[terminal-task versus ESAC design decision](decisions/terminal-task-success-and-claim-support.md)
+for the comparison boundary.
+
 ## Monitoring and feedback
 
 Monitoring asks whether behavior, inputs, dependencies, or consequences changed
