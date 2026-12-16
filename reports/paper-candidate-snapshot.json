@@ -1,0 +1,398 @@
+{
+  "candidates": [
+    {
+      "arxiv_id": "2612.21487v1",
+      "authors": [
+        "Zirui Wang",
+        "Shishir G. Patil",
+        "Han Zhang",
+        "Wen Ye",
+        "Shixing Yu"
+      ],
+      "doi": null,
+      "published": "2026-12-14",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "url": "https://arxiv.org/abs/2612.21487v1"
+    },
+    {
+      "arxiv_id": "2612.21772v1",
+      "authors": [
+        "Kiran Purohit"
+      ],
+      "doi": null,
+      "published": "2026-12-14",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Subset Selection Techniques for Robust and Efficient Machine Learning",
+      "url": "https://arxiv.org/abs/2612.21772v1"
+    },
+    {
+      "arxiv_id": "2612.23351v1",
+      "authors": [
+        "Issam Oukhay",
+        "Moataz Chouchen",
+        "Ali Ouni",
+        "Eman Abdullah Alomar"
+      ],
+      "doi": null,
+      "published": "2026-12-14",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches",
+      "url": "https://arxiv.org/abs/2612.23351v1"
+    },
+    {
+      "arxiv_id": "2612.21792v1",
+      "authors": [
+        "Olivier Philippe",
+        "Andr\u00e9s Felipe Castro Torres",
+        "Claudia Rosas Mendoza"
+      ],
+      "doi": null,
+      "published": "2026-12-14",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Prenomen: Conditioning a Local LLM on Name-Gender Dictionaries to Infer Author Gender",
+      "url": "https://arxiv.org/abs/2612.21792v1"
+    },
+    {
+      "arxiv_id": "2612.23283v1",
+      "authors": [
+        "Chu Fei Luo",
+        "Kevin Wang",
+        "Charles Zhu",
+        "Samuel Dahan",
+        "Xiaodan Zhu"
+      ],
+      "doi": null,
+      "published": "2026-12-14",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "url": "https://arxiv.org/abs/2612.23283v1"
+    },
+    {
+      "arxiv_id": "2612.20962v1",
+      "authors": [
+        "Van Le"
+      ],
+      "doi": null,
+      "published": "2026-12-13",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "QV\u0103n-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu N\u00f4m Cultural Heritage Model",
+      "url": "https://arxiv.org/abs/2612.20962v1"
+    },
+    {
+      "arxiv_id": "2612.21080v1",
+      "authors": [
+        "Yousef A. Radwan",
+        "Ahmad Yehia",
+        "Aly O. Abdelkareem",
+        "Abdelrahman Mohamed",
+        "Hesham Omran"
+      ],
+      "doi": null,
+      "published": "2026-12-13",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+      "url": "https://arxiv.org/abs/2612.21080v1"
+    },
+    {
+      "arxiv_id": "2612.18915v1",
+      "authors": [
+        "Enrico Santus",
+        "Ioana Baldini"
+      ],
+      "doi": null,
+      "published": "2026-12-11",
+      "query": "evaluator reliability",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+      "url": "https://arxiv.org/abs/2612.18915v1"
+    },
+    {
+      "arxiv_id": "2612.16742v1",
+      "authors": [
+        "Jiawei Xin",
+        "Minjie Chen"
+      ],
+      "doi": null,
+      "published": "2026-12-10",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.16742v1"
+    },
+    {
+      "arxiv_id": "2612.17026v1",
+      "authors": [
+        "Sai Yashwant",
+        "Siddhartha Jain",
+        "Lori Srivastava",
+        "Samaroha Chatterjee",
+        "Shubham"
+      ],
+      "doi": null,
+      "published": "2026-12-10",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.17026v1"
+    },
+    {
+      "arxiv_id": "2612.17256v1",
+      "authors": [
+        "Tatiana Bielakova"
+      ],
+      "doi": null,
+      "published": "2026-12-10",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "url": "https://arxiv.org/abs/2612.17256v1"
+    },
+    {
+      "arxiv_id": "2612.12565v1",
+      "authors": [
+        "Yuan-Ming Li",
+        "Xinyu Li",
+        "Yu-Ming Tang",
+        "Zehan Wang",
+        "Bowen Ping"
+      ],
+      "doi": null,
+      "published": "2026-12-08",
+      "query": "rubric evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Revisiting the Necessity of Serial Rubric Evaluation for Generative Video Reward Models",
+      "url": "https://arxiv.org/abs/2612.12565v1"
+    },
+    {
+      "arxiv_id": "2612.12308v2",
+      "authors": [
+        "Michael Hardy",
+        "Anka Reuel",
+        "Jodi M. Casabianca",
+        "Hansol Lee",
+        "Benjamin Domingue"
+      ],
+      "doi": null,
+      "published": "2026-12-08",
+      "query": "evaluator reliability",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.12308v2"
+    },
+    {
+      "arxiv_id": "2612.10501v1",
+      "authors": [
+        "Bohua Zhang",
+        "Weimin Ouyang",
+        "Yi Zhang",
+        "Xiaobao Wei",
+        "Jiajun Cao"
+      ],
+      "doi": null,
+      "published": "2026-12-07",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.10501v1"
+    },
+    {
+      "arxiv_id": "2612.10269v1",
+      "authors": [
+        "Pengfei Yao",
+        "Junhao Yu",
+        "Chuanrui Hu",
+        "Yunyun Han",
+        "Yafeng Deng"
+      ],
+      "doi": null,
+      "published": "2026-12-07",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Relay-Router: A Model Routing System for Real-World Agents",
+      "url": "https://arxiv.org/abs/2612.10269v1"
+    },
+    {
+      "arxiv_id": "2612.11906v1",
+      "authors": [
+        "Stylianos Psychias",
+        "Hanna Hubarava",
+        "Juri Opitz",
+        "Pius von D\u00e4niken",
+        "Andrianos Michail"
+      ],
+      "doi": null,
+      "published": "2026-12-07",
+      "query": "LLM evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "LLM Evaluation Discrepancies and How to Prevent Them",
+      "url": "https://arxiv.org/abs/2612.11906v1"
+    },
+    {
+      "arxiv_id": "2612.11019v1",
+      "authors": [
+        "Wenkai Chen",
+        "Tianshu Li",
+        "Wenyong Huang",
+        "Yichun Yin",
+        "Lifeng Shang"
+      ],
+      "doi": null,
+      "published": "2026-12-07",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+      "url": "https://arxiv.org/abs/2612.11019v1"
+    },
+    {
+      "arxiv_id": "2612.09244v1",
+      "authors": [
+        "Anirudh Gangadharan",
+        "Rakesh Pallala",
+        "Anjali Gangadharan",
+        "Telcia Niom",
+        "Disha Agrawal"
+      ],
+      "doi": null,
+      "published": "2026-12-05",
+      "query": "rubric evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost",
+      "url": "https://arxiv.org/abs/2612.09244v1"
+    },
+    {
+      "arxiv_id": "2612.08883v1",
+      "authors": [
+        "Jianxin Huang",
+        "Fengyuan Lu",
+        "Weinong Wang",
+        "Haotian Xu",
+        "Jingyi Peng"
+      ],
+      "doi": null,
+      "published": "2026-12-05",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+      "url": "https://arxiv.org/abs/2612.08883v1"
+    },
+    {
+      "arxiv_id": "2612.06954v1",
+      "authors": [
+        "Herman Wandabwa",
+        "Arun K Lenin",
+        "Julian Garratt",
+        "Shaila Pervin",
+        "Ruth A. Oliver"
+      ],
+      "doi": null,
+      "published": "2026-12-04",
+      "query": "agent evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+      "url": "https://arxiv.org/abs/2612.06954v1"
+    },
+    {
+      "arxiv_id": "2612.00491v1",
+      "authors": [
+        "Farhad Nouri",
+        "Niloufar Alipour Talemi",
+        "Fatemeh Afghah",
+        "Joseph Camp",
+        "Hossein Kashiani"
+      ],
+      "doi": null,
+      "published": "2026-11-30",
+      "query": "evaluator reliability",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.00491v1"
+    },
+    {
+      "arxiv_id": "2611.39572v3",
+      "authors": [
+        "Shaoli Hu",
+        "Kaichen Zhou",
+        "Xuan Qi",
+        "Yuhong Zhao",
+        "Yue Ma"
+      ],
+      "doi": null,
+      "published": "2026-11-29",
+      "query": "evaluator reliability",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "Agentic Robotics: A Functional Perspective",
+      "url": "https://arxiv.org/abs/2611.39572v3"
+    },
+    {
+      "arxiv_id": "2611.38442v1",
+      "authors": [
+        "Zhiyu Yang"
+      ],
+      "doi": null,
+      "published": "2026-11-28",
+      "query": "rubric evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+      "url": "https://arxiv.org/abs/2611.38442v1"
+    },
+    {
+      "arxiv_id": "2611.34852v1",
+      "authors": [
+        "Han Huang",
+        "Yuchen Yan",
+        "Xingyu Wu",
+        "Yijun Li",
+        "Chao Deng"
+      ],
+      "doi": null,
+      "published": "2026-11-25",
+      "query": "rubric evaluation",
+      "source": "arXiv",
+      "status": "candidate_needs_review",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "url": "https://arxiv.org/abs/2611.34852v1"
+    }
+  ],
+  "observed_at": "2026-12-16T10:51:25+00:00",
+  "queries": [
+    "LLM evaluation",
+    "agent evaluation",
+    "evaluator reliability",
+    "AI information seeking",
+    "rubric evaluation",
+    "AI agent safety"
+  ],
+  "schema_version": 1,
+  "scope": "metadata_only"
+}
