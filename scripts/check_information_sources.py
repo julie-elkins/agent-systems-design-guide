@@ -23,6 +23,7 @@ SOURCE_URLS = (
     "https://bdlund.github.io/ai-information-seeking/research.html",
     "https://claude.com/changelog",
     "https://github.com/sebkrier/intelligence-as-a-resource",
+    "https://github.com/kgkazakos/twin-litmus",
     "https://arxiv.org/abs/2612.02442",
     "https://cs329z.stanford.edu/index.html",
     "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",

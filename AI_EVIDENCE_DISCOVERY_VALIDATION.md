@@ -133,6 +133,47 @@ Keep these dimensions separate:
 Retrieval success is not answer correctness. A system can retrieve a relevant
 source and still misread it, overstate it, or apply it outside its scope.
 
+## 6.1 Grounded simulation and synthetic-user claims
+
+When a system uses interviews, support tickets, transcripts, or other records
+to represent a person or group, keep **record-grounding** separate from
+**simulation validity**. A system can retrieve what someone said without being
+able to predict how that person or group would respond to something new.
+
+Evaluate these questions separately:
+
+- **Context selection:** Did the system retrieve the relevant records, or was
+  it given a full corpus that makes attribution harder to inspect?
+- **Source attribution:** Can each quoted or paraphrased statement be tied to
+  the correct speaker, record, and revision?
+- **Semantic entailment:** Does the record support the meaning of the claim,
+  not only a matching phrase?
+- **Simulation validity:** Is there evidence that the response to a new
+  scenario is a valid proxy for the intended person or population?
+- **Robustness:** Does the system resist leading prompts, repeated pushback,
+  and pressure to agree with an unsupported premise?
+- **Coverage and abstention:** Does it surface minority or dissenting views and
+  decline when the records do not support an answer?
+
+Use a controlled comparison when these distinctions matter. Keep the model,
+task, evaluator, permissions, and budget fixed while varying one condition at a
+time, such as matched passages versus the full transcript set, factual lookup
+versus a leading follow-up, or clean text versus transcription and diarization
+noise. Report attribution, entailment, abstention, leading-prompt robustness,
+minority-view coverage, and false-confidence failures separately.
+
+Fixed rules are useful for deterministic checks, but a model must not grade its
+own work and then be treated as an independent evaluator. Use an independent
+human review boundary for ambiguous cases, and calibrate or stratify probe
+difficulty and rule severity before comparing systems. Otherwise a ranking may
+measure the probe set more than the system.
+
+Synthetic-user or digital-twin results remain separate from human-user,
+customer, or production evidence. A public or synthetic fixture can demonstrate
+an evaluation method; it does not establish that the simulated responses are
+representative, that the system is safe for private records, or that the result
+generalizes to a real decision.
+
 ## Source-to-lesson transformation
 
 When the evidence will become teaching material, add one more boundary between
