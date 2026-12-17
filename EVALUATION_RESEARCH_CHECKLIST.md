@@ -42,6 +42,7 @@ records study-specific evidence.
 | [Trial by Trace: Benchmarking AI Agent Harnesses for Reliability and Failure Attribution](https://arxiv.org/abs/2610.32285) | Does the trace identify whether a failure came from the task, model, harness, tool, environment, or evaluator? |
 | [Beneath the Surface: What We Overlook When We Talk About Agent Evolution](https://arxiv.org/abs/2611.07624) | Can aggregate gains hide regressions, cost increases, or loss of previously demonstrated capability? |
 | [The Horizon Gap: Planning, Memory, Execution, Training, and Evaluation for Long-Horizon LLM Agents](https://arxiv.org/abs/2608.06663) | Are long-horizon planning, memory, execution, training, and evaluation claims kept distinct? |
+| [twin-litmus](https://github.com/kgkazakos/twin-litmus) | Are record-grounded retrieval, source attribution, simulation validity, leading-prompt robustness, minority-view coverage, and abstention measured separately? |
 
 ## Use this checklist to assess or build an evaluation environment
 
@@ -134,6 +135,25 @@ also present.
 - [ ] Are multi-turn dependencies, retries, recovery, and state changes covered?
 - [ ] If several environments are used, are their difficulty and failure
       mechanisms described rather than silently pooled?
+
+### Grounded simulation and synthetic-user evidence
+
+- [ ] Is record retrieval evaluated separately from the validity of simulating a
+      response to a new situation?
+- [ ] Are source attribution and semantic entailment separate checks rather than
+      one quote-match score?
+- [ ] Are factual lookups, leading follow-ups, repeated pushback, and missing-
+      evidence cases represented?
+- [ ] Does the system surface minority or dissenting views and abstain when the
+      records do not support an answer?
+- [ ] Are context-selection strategies compared under the same model, task,
+      evaluator, permissions, and budget?
+- [ ] Are clean transcripts, transcription noise, and speaker-diarization
+      errors treated as separate evidence conditions when they matter?
+- [ ] Are synthetic-user or digital-twin results kept separate from human-user,
+      customer, and production evidence?
+- [ ] Have probe difficulty and rule severity been calibrated or stratified
+      before using the results to compare systems?
 
 ## 4. Case design and evidence
 

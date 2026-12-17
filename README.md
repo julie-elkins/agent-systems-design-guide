@@ -62,6 +62,7 @@ The repository includes a scheduled, metadata-only source watch for the public
 [AI and Information Seeking research site](https://bdlund.github.io/ai-information-seeking/),
 the [Claude changelog](https://claude.com/changelog), the
 [Intelligence as a Resource repository](https://github.com/sebkrier/intelligence-as-a-resource),
+[twin-litmus](https://github.com/kgkazakos/twin-litmus),
 [Freehand](https://arxiv.org/abs/2612.02442), and
 [Stanford CS 329Z](https://cs329z.stanford.edu/index.html), plus the public
 [paper-to-notebook learning article](https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/).
