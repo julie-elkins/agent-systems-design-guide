@@ -205,6 +205,9 @@ When people and agents work on the same Markdown or other editable artifact, kee
 repository or other canonical source — the authoritative copy — as the place where the
 accepted version lives. Treat the shared document as a review surface, and record:
 
+See the [shared human/agent handoff decision record](decisions/shared-human-agent-handoff.md)
+for the problem, rejected alternative, verification path, and claim boundary.
+
 - the source revision or commit the handoff started from;
 - who owns each section;
 - which sections an agent may edit and which require a person;

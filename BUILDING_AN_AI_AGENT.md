@@ -23,6 +23,29 @@ This guide is a lifecycle companion to
 focuses on evaluating and releasing an agent; this guide covers the decisions
 that should exist before and during the build.
 
+## First principles: the smallest useful agent loop
+
+Start with the smallest loop that makes the agent's boundary visible:
+
+1. The model interprets a bounded task.
+2. The model either returns a response or proposes one permitted tool call.
+3. The system checks authorization and the tool schema before the call.
+4. The tool returns a bounded result and an evidence receipt.
+5. The system decides whether to continue, stop, refuse, or escalate to a person.
+
+This is a teaching mechanism, not a production architecture. A **tool boundary**
+is the checked interface between the agent and an action or source. A **stopping
+condition** is the rule that ends the loop when the task is complete, evidence is
+missing, a limit is reached, or a human must decide. An **evidence receipt** is a
+small record of what was checked; it is not the raw prompt, tool payload, or
+provider output.
+
+For a learner, the useful artifact is a one-page loop record that names the task,
+allowed tool, authorization state, observed result, stopping condition, and what
+the example does not prove. Route evaluation, cost, rollback, and production
+trust questions to [Agent evaluation and release](AGENT_EVALUATION_AND_RELEASE.md)
+and the [Agent Assurance Harness](https://github.com/julie-elkins/agent-assurance-harness).
+
 ## 1. Define the job before choosing the model
 
 Write down:
